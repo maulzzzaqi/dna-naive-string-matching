@@ -1,0 +1,11 @@
+# Go
+backend/*.exe
+backend/tubes-aka-dna-backend
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
